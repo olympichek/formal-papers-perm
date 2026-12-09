@@ -10,7 +10,7 @@ jobs:
   build:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
       # Installs the toolchain from lean-toolchain, fetches the Mathlib cache
       # and runs `lake build`; warnings fail the build (warningAsError).
       - uses: leanprover/lean-action@v1
